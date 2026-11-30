@@ -64,7 +64,7 @@ scripts/
   charts.py         standard-library Python script generating SVG/PNG charts and tables
 results/            archived CSVs and generated charts
 Makefile            build, test, benchmark, ablation, and chart targets
-results.txt         complete logged benchmark outputs (M1 and M3 Pro)
+results.txt         complete logged benchmark outputs (M1, M3 Pro, and M4)
 ```
 
 ---
@@ -107,15 +107,15 @@ results.txt         complete logged benchmark outputs (M1 and M3 Pro)
 - **Diagnostic Matrix Sizes:** `64, 67, 68, 128, 255, 256, 512, 1000, 1024, 1100, 2048, 4096`, pairing `67`/`68` and `255`/`256` to isolate boundary overhead, `1000`/`1024`/`1100` to expose power-of-two cache conflicts, and `2048`/`4096` to stress main-memory bandwidth.
 
 ### Test Environments
-Both machines were tested plugged in with Low Power Mode turned off.
+All three machines were tested plugged in with Low Power Mode turned off.
 
-| Property | Machine 1 (Primary Baseline) | Machine 2 (Hardware Scaling Comparison) |
-|---|---|---|
-| **Device** | MacBook Air (M1, 2020) | MacBook Pro (M3 Pro) |
-| **Memory** | 8 GB unified memory | 18 GB unified memory |
-| **OS** | macOS 15.2 (build 24C101) | macOS 27.2.1 (build 26B131) |
-| **Compiler** | Apple clang 16.0.0 | Apple clang 21.0.0 |
-| **Flags** | `-O2 -Wall -fno-vectorize -fno-slp-vectorize` | `-O2 -Wall -fno-vectorize -fno-slp-vectorize` |
+| Property | Machine 1 (Primary Baseline) | Machine 2 (Hardware Scaling Comparison) | Machine 3 (M4 Air) |
+|---|---|---| --- |
+| **Device** | MacBook Air (M1, 2020) | MacBook Pro (M3 Pro) | MacBook Air (M4) |
+| **Memory** | 8 GB unified memory | 18 GB unified memory | 16 GB unified memory |
+| **OS** | macOS 15.2 (build 24C101) | macOS 27.2.1 (build 26B131) | macOS 27.2.1 (build 26B131) |
+| **Compiler** | Apple clang 16.0.0 | Apple clang 21.0.0 | Apple clang 21.0.0 |
+| **Flags** | `-O2 -Wall -fno-vectorize -fno-slp-vectorize` | `-O2 -Wall -fno-vectorize -fno-slp-vectorize` | `-O2 -Wall -fno-vectorize -fno-slp-vectorize` |
 
 ---
 
@@ -155,6 +155,22 @@ Both machines were tested plugged in with Low Power Mode turned off.
 | 2048 × 2048 | 11.5 | 29.0 | 64.1 | 1530.8 | 2.52x |
 | 4096 × 4096 | 11.5 | 27.3 | 50.8 | 1450.1 | 2.38x |
 
+#### MacBook Air (M4)
+| Matrix Size | Sequential | SIMD + Tile (4×4) | SIMD 8×8 | Accelerate | Speedup (4×4 vs Seq) |
+|---|---:|---:|---:|---:|---:|
+| 64 × 64 | 11.3 | 45.8 | 77.5 | 1022.4 | 4.05x |
+| 67 × 67 | 12.3 | 36.2 | 48.8 | 589.6 | 2.95x |
+| 68 × 68 | 12.6 | 47.9 | 62.0 | 602.9 | 3.79x |
+| 128 × 128 | 12.7 | 46.2 | 79.2 | 1569.7 | 3.65x |
+| 255 × 255 | 11.3 | 43.9 | 66.7 | 1626.1 | 3.89x |
+| 256 × 256 | 11.4 | 46.1 | 80.7 | 1771.1 | 4.06x |
+| 512 × 512 | 11.9 | 42.0 | 80.7 | 1768.8 | 3.54x |
+| 1000 × 1000 | 12.3 | 47.1 | 78.6 | 2039.5 | 3.84x |
+| 1024 × 1024 | 11.9 | 35.7 | 79.7 | 1508.8 | 3.00x |
+| 1100 × 1100 | 12.1 | 47.2 | 77.0 | 2032.4 | 3.91x |
+| 2048 × 2048 | 12.1 | 32.7 | 69.1 | 1705.6 | 2.71x |
+| 4096 × 4096 | 11.0 | 26.9 | 52.4 | 1542.1 | 2.45x |
+
 ### Speedup Breakdown (Ablation at Tile Size = 64)
 Each factor is the incremental speedup over the previous stage; the three multiply to the total speedup.
 
@@ -173,9 +189,26 @@ Each factor is the incremental speedup over the previous stage; the three multip
 | 2048 | 3.28x | 0.58x | 2.05x | 3.91x | 2.47x | 0.99x | 1.00x | 2.44x |
 | 4096 | 3.40x | 0.30x | 4.09x | 4.18x | 2.51x | 0.25x | 3.75x | 2.35x |
 
+#### MacBook Air (M4)
+| Size | Vectorization | Register Reuse | Cache Tiling | Total |
+|---|---:|---:|---:|---:|
+| 64 | 3.85x | 1.79x | 1.00x | 6.92x |
+| 67 | 1.40x | 2.08x | 1.01x | 2.93x |
+| 68 | 2.04x | 1.82x | 1.01x | 3.77x |
+| 128 | 2.24x | 1.39x | 1.18x | 3.69x |
+| 255 | 2.09x | 1.46x | 1.27x | 3.87x |
+| 256 | 2.63x | 1.18x | 1.31x | 4.07x |
+| 512 | 2.35x | 1.25x | 0.76x | 2.23x |
+| 1000 | 2.37x | 1.14x | 1.42x | 3.82x |
+| 1024 | 2.32x | 1.11x | 0.92x | 2.38x |
+| 1100 | 2.31x | 1.14x | 1.41x | 3.69x |
+| 2048 | 2.26x | 0.68x | 1.76x | 2.70x |
+| 4096 | 2.07x | 0.30x | 4.11x | 2.57x |
+
 ### Tile-Size Sweep Summary (SIMD + Tile GFLOPS)
 - **M1:** Tile `32` won every size up to `1100 × 1100` (peaking at `36.5` GFLOPS at `68 × 68`), but dropped `8%` behind Tile `64` at `2048 × 2048` (`21.6` vs `23.6` GFLOPS) and `15%` behind at `4096 × 4096` (`21.5` vs `25.3` GFLOPS).
 - **M3 Pro:** Tile `32` likewise won every size up to `1100 × 1100` (peaking at `45.4` GFLOPS at `1100 × 1100`), while Tile `256` took the lead at `2048 × 2048` (`31.5` GFLOPS) and `4096 × 4096` (`30.0` GFLOPS).
+- **M4 Air.** Tile `32` led at 10 of 12 sizes. Tile `64` led at `64 × 64` (`46.4` GFLOPS), and tile `128` led at `4096 × 4096` (`27.5` GFLOPS).
 - **Default Choice:** Tile `64` remains the default as a strong middle ground when matrices exceed cache capacity. Full per-tile tables are in [`results.txt`](results.txt).
 
 ### Charts (from M3 Pro results)
@@ -188,10 +221,10 @@ Each factor is the incremental speedup over the previous stage; the three multip
 
 ## 6. AHA Moments & Key Takeaways
 
-1. **Register reuse without cache tiling actively hurts performance on large matrices.** At `4096 × 4096`, holding a `4 × 4` block of `C` in registers across the entire `k` loop without tiling causes severe strided cache thrashing in `B`, dropping performance to **0.30×** (M1) and **0.25×** (M3 Pro) relative to naive vectorization. Adding cache tiling immediately recovers **4.09×** (M1) and **3.75×** (M3 Pro).
+1. **Register reuse without cache tiling actively hurts performance on large matrices.** At `4096 × 4096`, holding a `4 × 4` block of `C` in registers across the entire `k` loop without tiling causes severe strided cache thrashing in `B`, dropping performance to **0.30×** (M1) and **0.25×** (M3 Pro) relative to naive vectorization. Adding cache tiling immediately recovers **4.09×** (M1) and **3.75×** (M3 Pro). In the M4 Air run at the same size, untiled register reuse reached **0.30×** the SIMD-only stage. Adding cache tiling sped up that stage by **4.11×** and brought total speedup over sequential C to **2.57×**.
 2. **Power-of-two row strides trigger cache set-associativity conflicts.** On both chips, `1024 × 1024` suffered a steep throughput drop compared to neighboring non-power-of-two sizes `1000` and `1100` (`26.40` vs. `33.59`/`33.54` GFLOPS on M1; `33.1` vs. `46.6`/`46.3` GFLOPS on M3 Pro).
 3. **Micro-kernel width (latency hiding) beats raw vector width.** With only four accumulator registers, the `4 × 4` kernel is bottlenecked by `fmla` dependency latency. Expanding to `8 × 8` (16 accumulators) nearly doubles throughput on both architectures, reaching **64.28 GFLOPS** on M1 (~63% of theoretical single-core NEON peak) and **80.1 GFLOPS** on M3 Pro.
-4. **Hardware scaling changes relative speedup, not just raw GFLOPS.** Moving from M1 to M3 Pro nearly doubled the sequential baseline (`~6` → `~11.5` GFLOPS), while the latency-bound `4 × 4` kernel scaled ~1.4× (`~33` → `~46.5` GFLOPS). Consequently, raw speed rose substantially on M3 Pro, while the `4 × 4` relative speedup ratio tightened from `4.01×–6.32×` (M1) to `2.38×–4.25×` (M3 Pro).
+4. **Hardware scaling changes relative speedup, not just raw GFLOPS.** Moving from M1 to M3 Pro nearly doubled the sequential baseline (`~6` → `~11.5` GFLOPS), while the latency-bound `4 × 4` kernel scaled ~1.4× (`~33` → `~46.5` GFLOPS). Consequently, raw speed rose substantially on M3 Pro, while the `4 × 4` relative speedup ratio tightened from `4.01×–6.32×` (M1) to `2.38×–4.25×` (M3 Pro). At `1024 × 1024`, the M4 Air reached `35.7` GFLOPS with the `4 × 4` kernel and a `3.00×` speedup over its own sequential baseline.
 5. **Vectorizing boundary cleanup dramatically improves odd sizes.** Replacing the original scalar-only edge cleanup with NEON row cleanup (`simd_rows`) and unrolled column dot products (`scalar_last_columns`) lifted `67 × 67` on M1 from `~11` to `24.56` GFLOPS and `255 × 255` from `23` to `31.39` GFLOPS.
 6. **Measurement methodology matters as much as the kernel.** `clock()` measured summed CPU time across threads (distorting Apple Accelerate) and had a `1 µs` resolution floor; switching to `CLOCK_MONOTONIC_RAW` with `20 ms` adaptive sampling produced repeatable sub-microsecond measurements. We also observed that macOS Low Power Mode throttles M1 P-cores from `3.2 GHz` to `~1.95 GHz`, slowing every benchmark by `~1.6×`.
 
