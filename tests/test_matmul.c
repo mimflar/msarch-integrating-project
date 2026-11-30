@@ -47,7 +47,7 @@ Odd sizes (5, 7, 67, ...) also run the scalar leftover code.
 */
 int test_sizes()
 {
-    int sizes[] = {1, 3, 4, 5, 7, 8, 11, 16, 63, 64, 65, 67, 128, 129};
+    int sizes[] = {1, 3, 4, 5, 7, 8, 11, 16, 31, 32, 33, 63, 64, 65, 67, 128, 129, 255, 256, 257};
     int num_sizes = sizeof(sizes) / sizeof(sizes[0]);
 
     for (int s = 0; s < num_sizes; s++) {
@@ -81,6 +81,7 @@ int test_sizes()
 
 int main()
 {
+    printf("Testing NEON tile size: %d\n", (int)MATMUL_TILE_SIZE);
     if (!test_small() || !test_sizes())
         return 1;
     printf("All tests passed\n");
