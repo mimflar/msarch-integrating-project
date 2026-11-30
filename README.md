@@ -225,7 +225,7 @@ Each factor is the incremental speedup over the previous stage; the three multip
 | 512 × 512 | 0.083465 | 0.016011 | 3.22 | 16.77 | 5.21x |
 | 1024 × 1024 | 0.615835 | 0.132882 | 3.49 | 16.16 | 4.63x |
 
-**Week 10 Observations & Remaining Work Identified:** Preliminary tests passed all 14 sizes (`1` to `129`) with an absolute `1e-3` tolerance and achieved `2.94x–5.89x` speedups, while identifying six remaining Milestone 3 tasks: Apple Accelerate integration, tile-size tuning, `2048`/`4096` stress testing, relative tolerance checking, monotonic wall-clock timing, and an ablation study explaining speedups above `4x`—all of which were completed in Milestone 3 above.
+**Week 10 Observations & Remaining Work Identified:** Preliminary tests passed all 14 sizes (`1` to `129`) with an absolute `1e-3` tolerance and achieved `2.94x–5.89x` speedups, while identifying six remaining Milestone 3 tasks: Apple Accelerate integration, tile-size tuning, `2048`/`4096` stress testing, relative tolerance checking, monotonic wall-clock timing, and an ablation study explaining speedups above `4x`, all of which were completed in Milestone 3 above.
 
 ---
 
