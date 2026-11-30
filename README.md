@@ -91,7 +91,9 @@ make charts
 
 Each run writes `build/tile-<size>/bench.csv`, and `make charts` draws the `SIMD + Tile` throughput of every tile relative to tile `64`. Each run includes the `2048` and `4096` sizes, so the sweep takes about ten minutes. Use `make test TILE=32` to run the correctness tests at tile size `32`, or substitute another tile size. `make ablation TILE=32` runs the speedup breakdown with that tile size.
 
-In the sweep recorded with the wall-clock timer, tile `32` was the fastest at every size up to `1100`, by 2% to 18% over tile `64`. It was 8% slower than tile `64` at `2048` and 15% slower at `4096`, where tiles of `64` and up were the fastest. The default stays at `64`, because cache tiling matters most for matrices that do not fit in the caches. [`results.txt`](results.txt) keeps the earlier sweep, which was timed as CPU time with `clock()`.
+In the sweep recorded with the wall-clock timer, tile `32` was the fastest at every size up to `1100`, by 2% to 18% over tile `64`. It was 8% slower than tile `64` at `2048` and 15% slower at `4096`, where tiles of `64` and up were the fastest. The default stays at `64`, because cache tiling matters most for matrices that do not fit in the caches.
+
+[`results.txt`](results.txt) records the full wall-clock results from both the MacBook Air (M1) baseline and the MacBook Pro (M3 Pro) comparison, along with the earlier `clock()` sweep.
 
 ## Charts
 
@@ -114,7 +116,7 @@ include/
   utils.h           declarations of the helper functions and the relative tolerance
 src/
   matmul_seq.c      sequential version (i-k-j loops)
-  matmul_simd.c     NEON assembly + cache tiling version, and the two partial versions
+  matmul_simd.c     NEON assembly + cache tiling (4x4 and 8x8), and the two partial versions
   utils.c           new_matrix, fill_random, verify_correctness, average_time
   main.c            benchmark with the Apple Accelerate reference
   ablation.c        speedup breakdown (make ablation)
