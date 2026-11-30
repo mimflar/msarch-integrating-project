@@ -178,7 +178,7 @@ Each factor is the incremental speedup over the previous stage; the three multip
 - **M3 Pro:** Tile `32` likewise won every size up to `1100 × 1100` (peaking at `45.4` GFLOPS at `1100 × 1100`), while Tile `256` took the lead at `2048 × 2048` (`31.5` GFLOPS) and `4096 × 4096` (`30.0` GFLOPS).
 - **Default Choice:** Tile `64` remains the default as a strong middle ground when matrices exceed cache capacity. Full per-tile tables are in [`results.txt`](results.txt).
 
-### Charts
+### Charts (from M3 Pro results)
 ![Throughput by Matrix Size](results/m3-pro/charts/gflops.png)
 ![Throughput Including Apple Accelerate](results/m3-pro/charts/gflops_with_accelerate.png)
 ![Speedup Breakdown](results/m3-pro/charts/speedup_breakdown.png)
