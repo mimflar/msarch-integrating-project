@@ -13,25 +13,39 @@ BUILD_DIR = build/tile-$(TILE)
 TILE_CFLAGS = -DMATMUL_TILE_SIZE=$(TILE)
 endif
 
-all: $(BUILD_DIR)/bench $(BUILD_DIR)/test_matmul
+all: $(BUILD_DIR)/bench $(BUILD_DIR)/ablation $(BUILD_DIR)/test_matmul
 
 # Benchmark program
 $(BUILD_DIR)/bench: $(SRC) src/main.c $(HEADERS) Makefile
 	mkdir -p $(@D)
 	$(CC) $(CFLAGS) $(TILE_CFLAGS) -DACCELERATE_NEW_LAPACK $(SRC) src/main.c -o $@ -framework Accelerate
 
+# Speedup breakdown program
+$(BUILD_DIR)/ablation: $(SRC) src/ablation.c $(HEADERS) Makefile
+	mkdir -p $(@D)
+	$(CC) $(CFLAGS) $(TILE_CFLAGS) $(SRC) src/ablation.c -o $@
+
 # Test program
 $(BUILD_DIR)/test_matmul: $(SRC) tests/test_matmul.c $(HEADERS) Makefile
 	mkdir -p $(@D)
 	$(CC) $(CFLAGS) $(TILE_CFLAGS) $(SRC) tests/test_matmul.c -o $@
 
+# SIZES picks the matrix sizes, for example: make run SIZES="1000 1024 1100"
+# Results also go to a CSV file in the build directory, for make charts.
 run: $(BUILD_DIR)/bench
-	./$(BUILD_DIR)/bench
+	./$(BUILD_DIR)/bench --csv $(BUILD_DIR)/bench.csv $(SIZES)
+
+ablation: $(BUILD_DIR)/ablation
+	./$(BUILD_DIR)/ablation --csv $(BUILD_DIR)/ablation.csv $(SIZES)
 
 test: $(BUILD_DIR)/test_matmul
 	./$(BUILD_DIR)/test_matmul
 
+# Charts from the CSV files under build/, written to build/charts/
+charts:
+	python3 scripts/charts.py build build/charts
+
 clean:
 	rm -rf build
 
-.PHONY: all run test clean
+.PHONY: all run ablation test charts clean
