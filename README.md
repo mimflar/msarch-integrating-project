@@ -4,7 +4,7 @@
 
 - **Source Code:** [`src/`](src/) · [`include/`](include/) · [`tests/`](tests/) · [`scripts/`](scripts/) · [`Makefile`](Makefile)
 - **Full Benchmark Logs:** [`results.txt`](results.txt)
-- **Short Video Presentation:** [Watch the Short Video Presentation](./Short%20Final%20Presentation.mp4)
+- **Short Video Presentation:** [Watch the Short Video Presentation](https://youtu.be/gsumx6U064k)
 
 > Sections below are ordered in reverse chronological order: **Final Report (Milestone 3)** → **Mid-Project Update (Milestone 2)** → **Project Proposal (Milestone 1)**.
 
