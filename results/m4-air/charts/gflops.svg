@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title>Throughput by matrix size</title>
+<rect x="0" y="0" width="800" height="450" fill="#fcfcfb"/>
+<text x="64.0" y="30.0" font-size="16" fill="#0b0b0b" text-anchor="start" font-weight="bold">Throughput by matrix size</text>
+<text x="64.0" y="51.0" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">GFLOPS, higher is better. NEON tile size 64.</text>
+<line x1="64" y1="74" x2="82" y2="74" stroke="#2a78d6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="73" cy="74" r="3.5" fill="#2a78d6"/>
+<text x="88.0" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">Sequential</text>
+<line x1="177.6" y1="74" x2="195.6" y2="74" stroke="#eb6834" stroke-width="2" stroke-linecap="round"/>
+<circle cx="186.6" cy="74" r="3.5" fill="#eb6834"/>
+<text x="201.6" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">SIMD + Tile</text>
+<line x1="298.15999999999997" y1="74" x2="316.15999999999997" y2="74" stroke="#1baf7a" stroke-width="2" stroke-linecap="round"/>
+<circle cx="307.15999999999997" cy="74" r="3.5" fill="#1baf7a"/>
+<text x="322.2" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">SIMD 8x8</text>
+<line x1="64" y1="390.0" x2="682" y2="390.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="56.0" y="394.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">0</text>
+<line x1="64" y1="334.4" x2="682" y2="334.4" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="338.4" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">20</text>
+<line x1="64" y1="278.8" x2="682" y2="278.8" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="282.8" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">40</text>
+<line x1="64" y1="223.2" x2="682" y2="223.2" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="227.2" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">60</text>
+<line x1="64" y1="167.6" x2="682" y2="167.6" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="171.6" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">80</text>
+<line x1="64" y1="112.0" x2="682" y2="112.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="116.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">100</text>
+<text x="56.0" y="98.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">GFLOPS</text>
+<text x="89.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">64</text>
+<text x="141.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">67</text>
+<text x="192.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">68</text>
+<text x="244.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">128</text>
+<text x="295.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">255</text>
+<text x="347.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">256</text>
+<text x="398.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">512</text>
+<text x="450.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">1000</text>
+<text x="501.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">1024</text>
+<text x="553.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">1100</text>
+<text x="604.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">2048</text>
+<text x="656.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">4096</text>
+<text x="373.0" y="434.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">Matrix size N (for N x N matrices), evenly spaced</text>
+<path d="M89.8,358.6 L141.2,355.9 L192.8,354.9 L244.2,354.8 L295.8,358.6 L347.2,358.4 L398.8,357.0 L450.2,355.9 L501.8,356.9 L553.2,356.4 L604.8,356.4 L656.2,359.4" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89.8" cy="358.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="141.2" cy="355.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="192.8" cy="354.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="244.2" cy="354.8" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="295.8" cy="358.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="347.2" cy="358.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="398.8" cy="357.0" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="450.2" cy="355.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="501.8" cy="356.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="553.2" cy="356.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="604.8" cy="356.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.2" cy="359.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M89.8,262.7 L141.2,289.3 L192.8,256.9 L244.2,261.6 L295.8,268.0 L347.2,261.8 L398.8,273.3 L450.2,259.2 L501.8,290.8 L553.2,258.8 L604.8,299.0 L656.2,315.2" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89.8" cy="262.7" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="141.2" cy="289.3" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="192.8" cy="256.9" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="244.2" cy="261.6" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="295.8" cy="268.0" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="347.2" cy="261.8" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="398.8" cy="273.3" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="450.2" cy="259.2" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="501.8" cy="290.8" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="553.2" cy="258.8" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="604.8" cy="299.0" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.2" cy="315.2" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M89.8,174.6 L141.2,254.2 L192.8,217.6 L244.2,169.8 L295.8,204.7 L347.2,165.8 L398.8,165.5 L450.2,171.4 L501.8,168.5 L553.2,175.9 L604.8,197.8 L656.2,244.2" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89.8" cy="174.6" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="141.2" cy="254.2" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="192.8" cy="217.6" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="244.2" cy="169.8" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="295.8" cy="204.7" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="347.2" cy="165.8" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="398.8" cy="165.5" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="450.2" cy="171.4" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="501.8" cy="168.5" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="553.2" cy="175.9" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="604.8" cy="197.8" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.2" cy="244.2" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="666.2" y="248.2" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">SIMD 8x8</text>
+<text x="666.2" y="319.2" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">SIMD + Tile</text>
+<text x="666.2" y="363.4" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">Sequential</text>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title>Effect of the NEON tile size</title>
+<rect x="0" y="0" width="800" height="450" fill="#fcfcfb"/>
+<text x="64.0" y="30.0" font-size="16" fill="#0b0b0b" text-anchor="start" font-weight="bold">Effect of the NEON tile size</text>
+<text x="64.0" y="51.0" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">SIMD + Tile throughput relative to tile 64. Above 1 is faster.</text>
+<line x1="64" y1="74" x2="82" y2="74" stroke="#86b6ef" stroke-width="2" stroke-linecap="round"/>
+<circle cx="73" cy="74" r="3.5" fill="#86b6ef"/>
+<text x="88.0" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">tile 32</text>
+<line x1="156.72" y1="74" x2="174.72" y2="74" stroke="#3987e5" stroke-width="2" stroke-linecap="round"/>
+<circle cx="165.72" cy="74" r="3.5" fill="#3987e5"/>
+<text x="180.7" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">tile 64</text>
+<line x1="249.44" y1="74" x2="267.44" y2="74" stroke="#1c5cab" stroke-width="2" stroke-linecap="round"/>
+<circle cx="258.44" cy="74" r="3.5" fill="#1c5cab"/>
+<text x="273.4" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">tile 128</text>
+<line x1="349.12" y1="74" x2="367.12" y2="74" stroke="#0d366b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="358.12" cy="74" r="3.5" fill="#0d366b"/>
+<text x="373.1" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">tile 256</text>
+<line x1="64" y1="390.0" x2="682" y2="390.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="394.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">0.6</text>
+<line x1="64" y1="334.4" x2="682" y2="334.4" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="338.4" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">0.8</text>
+<line x1="64" y1="278.8" x2="682" y2="278.8" stroke="#c3c2b7" stroke-width="1"/>
+<text x="56.0" y="282.8" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">1</text>
+<line x1="64" y1="223.2" x2="682" y2="223.2" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="227.2" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">1.2</text>
+<line x1="64" y1="167.6" x2="682" y2="167.6" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="171.6" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">1.4</text>
+<line x1="64" y1="112.0" x2="682" y2="112.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="116.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">1.6</text>
+<text x="56.0" y="98.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">vs tile 64</text>
+<text x="89.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">64</text>
+<text x="141.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">67</text>
+<text x="192.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">68</text>
+<text x="244.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">128</text>
+<text x="295.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">255</text>
+<text x="347.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">256</text>
+<text x="398.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">512</text>
+<text x="450.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">1000</text>
+<text x="501.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">1024</text>
+<text x="553.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">1100</text>
+<text x="604.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">2048</text>
+<text x="656.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">4096</text>
+<text x="373.0" y="434.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">Matrix size N (for N x N matrices), evenly spaced</text>
+<path d="M89.8,298.1 L141.2,261.2 L192.8,220.4 L244.2,223.2 L295.8,190.7 L347.2,188.7 L398.8,156.9 L450.2,231.3 L501.8,190.7 L553.2,240.8 L604.8,268.8 L656.2,312.7" fill="none" stroke="#86b6ef" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89.8" cy="298.1" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="141.2" cy="261.2" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="192.8" cy="220.4" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="244.2" cy="223.2" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="295.8" cy="190.7" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="347.2" cy="188.7" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="398.8" cy="156.9" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="450.2" cy="231.3" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="501.8" cy="190.7" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="553.2" cy="240.8" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="604.8" cy="268.8" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.2" cy="312.7" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M89.8,278.8 L141.2,278.8 L192.8,278.8 L244.2,278.8 L295.8,278.8 L347.2,278.8 L398.8,278.8 L450.2,278.8 L501.8,278.8 L553.2,278.8 L604.8,278.8 L656.2,278.8" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89.8" cy="278.8" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="141.2" cy="278.8" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="192.8" cy="278.8" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="244.2" cy="278.8" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="295.8" cy="278.8" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="347.2" cy="278.8" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="398.8" cy="278.8" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="450.2" cy="278.8" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="501.8" cy="278.8" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="553.2" cy="278.8" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="604.8" cy="278.8" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.2" cy="278.8" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M89.8,284.7 L141.2,291.9 L192.8,286.8 L244.2,331.9 L295.8,319.0 L347.2,329.7 L398.8,314.1 L450.2,327.0 L501.8,299.5 L553.2,318.9 L604.8,273.5 L656.2,270.0" fill="none" stroke="#1c5cab" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89.8" cy="284.7" r="4" fill="#1c5cab" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="141.2" cy="291.9" r="4" fill="#1c5cab" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="192.8" cy="286.8" r="4" fill="#1c5cab" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="244.2" cy="331.9" r="4" fill="#1c5cab" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="295.8" cy="319.0" r="4" fill="#1c5cab" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="347.2" cy="329.7" r="4" fill="#1c5cab" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="398.8" cy="314.1" r="4" fill="#1c5cab" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="450.2" cy="327.0" r="4" fill="#1c5cab" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="501.8" cy="299.5" r="4" fill="#1c5cab" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="553.2" cy="318.9" r="4" fill="#1c5cab" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="604.8" cy="273.5" r="4" fill="#1c5cab" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.2" cy="270.0" r="4" fill="#1c5cab" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M89.8,297.8 L141.2,293.5 L192.8,284.1 L244.2,323.4 L295.8,328.3 L347.2,332.8 L398.8,322.9 L450.2,344.0 L501.8,289.6 L553.2,346.8 L604.8,379.4 L656.2,276.8" fill="none" stroke="#0d366b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89.8" cy="297.8" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="141.2" cy="293.5" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="192.8" cy="284.1" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="244.2" cy="323.4" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="295.8" cy="328.3" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="347.2" cy="332.8" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="398.8" cy="322.9" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="450.2" cy="344.0" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="501.8" cy="289.6" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="553.2" cy="346.8" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="604.8" cy="379.4" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.2" cy="276.8" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+</svg>

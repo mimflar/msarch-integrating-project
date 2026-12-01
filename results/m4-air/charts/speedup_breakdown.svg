@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title>Where the NEON speedup comes from</title>
+<rect x="0" y="0" width="800" height="450" fill="#fcfcfb"/>
+<text x="64.0" y="30.0" font-size="16" fill="#0b0b0b" text-anchor="start" font-weight="bold">Where the NEON speedup comes from</text>
+<text x="64.0" y="51.0" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">Speedup from each step over the step before it, on a log scale. The three multiply to the total. Tile size 64.</text>
+<rect x="64" y="69" width="10" height="10" rx="2" fill="#2a78d6"/>
+<text x="80.0" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">Vectorization</text>
+<rect x="190.48" y="69" width="10" height="10" rx="2" fill="#eb6834"/>
+<text x="206.5" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">Register reuse</text>
+<rect x="323.91999999999996" y="69" width="10" height="10" rx="2" fill="#1baf7a"/>
+<text x="339.9" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">Cache tiling</text>
+<line x1="64" y1="390.0" x2="682" y2="390.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="394.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">0.25x</text>
+<line x1="64" y1="334.4" x2="682" y2="334.4" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="338.4" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">0.5x</text>
+<line x1="64" y1="278.8" x2="682" y2="278.8" stroke="#c3c2b7" stroke-width="1"/>
+<text x="56.0" y="282.8" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">1x</text>
+<line x1="64" y1="223.2" x2="682" y2="223.2" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="227.2" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">2x</text>
+<line x1="64" y1="167.6" x2="682" y2="167.6" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="171.6" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">4x</text>
+<line x1="64" y1="112.0" x2="682" y2="112.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="116.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">8x</text>
+<text x="56.0" y="98.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">speedup</text>
+<text x="89.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">64</text>
+<text x="141.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">67</text>
+<text x="192.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">68</text>
+<text x="244.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">128</text>
+<text x="295.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">255</text>
+<text x="347.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">256</text>
+<text x="398.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">512</text>
+<text x="450.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">1000</text>
+<text x="501.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">1024</text>
+<text x="553.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">1100</text>
+<text x="604.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">2048</text>
+<text x="656.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">4096</text>
+<text x="373.0" y="434.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">Matrix size N (for N x N matrices), evenly spaced</text>
+<path d="M71.0,278.8 L71.0,174.6 Q71.0,170.6 75.0,170.6 L78.2,170.6 Q82.2,170.6 82.2,174.6 L82.2,278.8 Z" fill="#2a78d6"/>
+<path d="M84.2,278.8 L84.2,236.1 Q84.2,232.1 88.2,232.1 L91.3,232.1 Q95.3,232.1 95.3,236.1 L95.3,278.8 Z" fill="#eb6834"/>
+<path d="M97.3,278.8 L97.3,278.8 Q97.3,278.5 97.6,278.5 L108.2,278.5 Q108.5,278.5 108.5,278.8 L108.5,278.8 Z" fill="#1baf7a"/>
+<path d="M122.5,278.8 L122.5,256.0 Q122.5,252.0 126.5,252.0 L129.7,252.0 Q133.7,252.0 133.7,256.0 L133.7,278.8 Z" fill="#2a78d6"/>
+<path d="M135.7,278.8 L135.7,224.1 Q135.7,220.1 139.7,220.1 L142.8,220.1 Q146.8,220.1 146.8,224.1 L146.8,278.8 Z" fill="#eb6834"/>
+<path d="M148.8,278.8 L148.8,278.8 Q148.8,278.1 149.5,278.1 L159.3,278.1 Q160.0,278.1 160.0,278.8 L160.0,278.8 Z" fill="#1baf7a"/>
+<path d="M174.0,278.8 L174.0,225.5 Q174.0,221.5 178.0,221.5 L181.2,221.5 Q185.2,221.5 185.2,225.5 L185.2,278.8 Z" fill="#2a78d6"/>
+<path d="M187.2,278.8 L187.2,234.6 Q187.2,230.6 191.2,230.6 L194.3,230.6 Q198.3,230.6 198.3,234.6 L198.3,278.8 Z" fill="#eb6834"/>
+<path d="M200.3,278.8 L200.3,278.8 Q200.3,277.8 201.4,277.8 L210.5,277.8 Q211.5,277.8 211.5,278.8 L211.5,278.8 Z" fill="#1baf7a"/>
+<path d="M225.5,278.8 L225.5,218.0 Q225.5,214.0 229.5,214.0 L232.7,214.0 Q236.7,214.0 236.7,218.0 L236.7,278.8 Z" fill="#2a78d6"/>
+<path d="M238.7,278.8 L238.7,256.3 Q238.7,252.3 242.7,252.3 L245.8,252.3 Q249.8,252.3 249.8,256.3 L249.8,278.8 Z" fill="#eb6834"/>
+<path d="M251.8,278.8 L251.8,269.5 Q251.8,265.5 255.8,265.5 L259.0,265.5 Q263.0,265.5 263.0,269.5 L263.0,278.8 Z" fill="#1baf7a"/>
+<path d="M277.0,278.8 L277.0,223.8 Q277.0,219.8 281.0,219.8 L284.2,219.8 Q288.2,219.8 288.2,223.8 L288.2,278.8 Z" fill="#2a78d6"/>
+<path d="M290.2,278.8 L290.2,252.6 Q290.2,248.6 294.2,248.6 L297.3,248.6 Q301.3,248.6 301.3,252.6 L301.3,278.8 Z" fill="#eb6834"/>
+<path d="M303.3,278.8 L303.3,263.5 Q303.3,259.5 307.3,259.5 L310.5,259.5 Q314.5,259.5 314.5,263.5 L314.5,278.8 Z" fill="#1baf7a"/>
+<path d="M328.5,278.8 L328.5,205.1 Q328.5,201.1 332.5,201.1 L335.7,201.1 Q339.7,201.1 339.7,205.1 L339.7,278.8 Z" fill="#2a78d6"/>
+<path d="M341.7,278.8 L341.7,269.7 Q341.7,265.7 345.7,265.7 L348.8,265.7 Q352.8,265.7 352.8,269.7 L352.8,278.8 Z" fill="#eb6834"/>
+<path d="M354.8,278.8 L354.8,260.9 Q354.8,256.9 358.8,256.9 L362.0,256.9 Q366.0,256.9 366.0,260.9 L366.0,278.8 Z" fill="#1baf7a"/>
+<path d="M380.0,278.8 L380.0,214.2 Q380.0,210.2 384.0,210.2 L387.2,210.2 Q391.2,210.2 391.2,214.2 L391.2,278.8 Z" fill="#2a78d6"/>
+<path d="M393.2,278.8 L393.2,265.2 Q393.2,261.2 397.2,261.2 L400.3,261.2 Q404.3,261.2 404.3,265.2 L404.3,278.8 Z" fill="#eb6834"/>
+<path d="M406.3,278.8 L406.3,296.8 Q406.3,300.8 410.3,300.8 L413.5,300.8 Q417.5,300.8 417.5,296.8 L417.5,278.8 Z" fill="#1baf7a"/>
+<path d="M431.5,278.8 L431.5,213.7 Q431.5,209.7 435.5,209.7 L438.7,209.7 Q442.7,209.7 442.7,213.7 L442.7,278.8 Z" fill="#2a78d6"/>
+<path d="M444.7,278.8 L444.7,272.5 Q444.7,268.5 448.7,268.5 L451.8,268.5 Q455.8,268.5 455.8,272.5 L455.8,278.8 Z" fill="#eb6834"/>
+<path d="M457.8,278.8 L457.8,254.6 Q457.8,250.6 461.8,250.6 L465.0,250.6 Q469.0,250.6 469.0,254.6 L469.0,278.8 Z" fill="#1baf7a"/>
+<path d="M483.0,278.8 L483.0,215.2 Q483.0,211.2 487.0,211.2 L490.2,211.2 Q494.2,211.2 494.2,215.2 L494.2,278.8 Z" fill="#2a78d6"/>
+<path d="M496.2,278.8 L496.2,274.3 Q496.2,270.3 500.2,270.3 L503.3,270.3 Q507.3,270.3 507.3,274.3 L507.3,278.8 Z" fill="#eb6834"/>
+<path d="M509.3,278.8 L509.3,281.3 Q509.3,285.3 513.3,285.3 L516.5,285.3 Q520.5,285.3 520.5,281.3 L520.5,278.8 Z" fill="#1baf7a"/>
+<path d="M534.5,278.8 L534.5,215.8 Q534.5,211.8 538.5,211.8 L541.7,211.8 Q545.7,211.8 545.7,215.8 L545.7,278.8 Z" fill="#2a78d6"/>
+<path d="M547.7,278.8 L547.7,272.6 Q547.7,268.6 551.7,268.6 L554.8,268.6 Q558.8,268.6 558.8,272.6 L558.8,278.8 Z" fill="#eb6834"/>
+<path d="M560.8,278.8 L560.8,255.3 Q560.8,251.3 564.8,251.3 L568.0,251.3 Q572.0,251.3 572.0,255.3 L572.0,278.8 Z" fill="#1baf7a"/>
+<path d="M586.0,278.8 L586.0,217.4 Q586.0,213.4 590.0,213.4 L593.2,213.4 Q597.2,213.4 597.2,217.4 L597.2,278.8 Z" fill="#2a78d6"/>
+<path d="M599.2,278.8 L599.2,305.9 Q599.2,309.9 603.2,309.9 L606.3,309.9 Q610.3,309.9 610.3,305.9 L610.3,278.8 Z" fill="#eb6834"/>
+<path d="M612.3,278.8 L612.3,237.6 Q612.3,233.6 616.3,233.6 L619.5,233.6 Q623.5,233.6 623.5,237.6 L623.5,278.8 Z" fill="#1baf7a"/>
+<path d="M637.5,278.8 L637.5,224.3 Q637.5,220.3 641.5,220.3 L644.7,220.3 Q648.7,220.3 648.7,224.3 L648.7,278.8 Z" fill="#2a78d6"/>
+<path d="M650.7,278.8 L650.7,371.1 Q650.7,375.1 654.7,375.1 L657.8,375.1 Q661.8,375.1 661.8,371.1 L661.8,278.8 Z" fill="#eb6834"/>
+<path d="M663.8,278.8 L663.8,169.4 Q663.8,165.4 667.8,165.4 L671.0,165.4 Q675.0,165.4 675.0,169.4 L675.0,278.8 Z" fill="#1baf7a"/>
+<line x1="64" y1="278.8" x2="682" y2="278.8" stroke="#c3c2b7" stroke-width="1"/>
+</svg>

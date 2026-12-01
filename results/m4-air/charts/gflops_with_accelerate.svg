@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title>Throughput including Apple Accelerate</title>
+<rect x="0" y="0" width="800" height="450" fill="#fcfcfb"/>
+<text x="64.0" y="30.0" font-size="16" fill="#0b0b0b" text-anchor="start" font-weight="bold">Throughput including Apple Accelerate</text>
+<text x="64.0" y="51.0" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">GFLOPS on a log scale. NEON tile size 64.</text>
+<line x1="64" y1="74" x2="82" y2="74" stroke="#2a78d6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="73" cy="74" r="3.5" fill="#2a78d6"/>
+<text x="88.0" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">Sequential</text>
+<line x1="177.6" y1="74" x2="195.6" y2="74" stroke="#eb6834" stroke-width="2" stroke-linecap="round"/>
+<circle cx="186.6" cy="74" r="3.5" fill="#eb6834"/>
+<text x="201.6" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">SIMD + Tile</text>
+<line x1="298.15999999999997" y1="74" x2="316.15999999999997" y2="74" stroke="#1baf7a" stroke-width="2" stroke-linecap="round"/>
+<circle cx="307.15999999999997" cy="74" r="3.5" fill="#1baf7a"/>
+<text x="322.2" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">SIMD 8x8</text>
+<line x1="397.84" y1="74" x2="415.84" y2="74" stroke="#eda100" stroke-width="2" stroke-linecap="round"/>
+<circle cx="406.84" cy="74" r="3.5" fill="#eda100"/>
+<text x="421.8" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">Accelerate</text>
+<line x1="64" y1="390.0" x2="682" y2="390.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="394.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">10</text>
+<line x1="64" y1="297.3" x2="682" y2="297.3" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="301.3" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">100</text>
+<line x1="64" y1="204.7" x2="682" y2="204.7" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="208.7" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">1,000</text>
+<line x1="64" y1="112.0" x2="682" y2="112.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="116.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">10,000</text>
+<text x="56.0" y="98.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">GFLOPS</text>
+<text x="89.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">64</text>
+<text x="141.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">67</text>
+<text x="192.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">68</text>
+<text x="244.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">128</text>
+<text x="295.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">255</text>
+<text x="347.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">256</text>
+<text x="398.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">512</text>
+<text x="450.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">1000</text>
+<text x="501.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">1024</text>
+<text x="553.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">1100</text>
+<text x="604.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">2048</text>
+<text x="656.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">4096</text>
+<text x="373.0" y="434.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">Matrix size N (for N x N matrices), evenly spaced</text>
+<path d="M89.8,385.1 L141.2,381.7 L192.8,380.6 L244.2,380.5 L295.8,385.1 L347.2,384.9 L398.8,383.1 L450.2,381.8 L501.8,382.9 L553.2,382.4 L604.8,382.4 L656.2,386.1" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89.8" cy="385.1" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="141.2" cy="381.7" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="192.8" cy="380.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="244.2" cy="380.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="295.8" cy="385.1" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="347.2" cy="384.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="398.8" cy="383.1" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="450.2" cy="381.8" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="501.8" cy="382.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="553.2" cy="382.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="604.8" cy="382.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.2" cy="386.1" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M89.8,328.8 L141.2,338.2 L192.8,327.0 L244.2,328.4 L295.8,330.5 L347.2,328.5 L398.8,332.3 L450.2,327.7 L501.8,338.8 L553.2,327.5 L604.8,342.3 L656.2,350.2" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89.8" cy="328.8" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="141.2" cy="338.2" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="192.8" cy="327.0" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="244.2" cy="328.4" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="295.8" cy="330.5" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="347.2" cy="328.5" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="398.8" cy="332.3" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="450.2" cy="327.7" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="501.8" cy="338.8" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="553.2" cy="327.5" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="604.8" cy="342.3" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.2" cy="350.2" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M89.8,307.6 L141.2,326.2 L192.8,316.6 L244.2,306.7 L295.8,313.7 L347.2,306.0 L398.8,305.9 L450.2,307.0 L501.8,306.5 L553.2,307.8 L604.8,312.2 L656.2,323.3" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89.8" cy="307.6" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="141.2" cy="326.2" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="192.8" cy="316.6" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="244.2" cy="306.7" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="295.8" cy="313.7" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="347.2" cy="306.0" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="398.8" cy="305.9" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="450.2" cy="307.0" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="501.8" cy="306.5" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="553.2" cy="307.8" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="604.8" cy="312.2" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.2" cy="323.3" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M89.8,203.8 L141.2,225.9 L192.8,225.0 L244.2,186.5 L295.8,185.1 L347.2,181.7 L398.8,181.7 L450.2,176.0 L501.8,188.1 L553.2,176.1 L604.8,183.2 L656.2,187.2" fill="none" stroke="#eda100" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89.8" cy="203.8" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="141.2" cy="225.9" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="192.8" cy="225.0" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="244.2" cy="186.5" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="295.8" cy="185.1" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="347.2" cy="181.7" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="398.8" cy="181.7" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="450.2" cy="176.0" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="501.8" cy="188.1" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="553.2" cy="176.1" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="604.8" cy="183.2" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.2" cy="187.2" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<text x="666.2" y="191.2" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">Accelerate</text>
+<text x="666.2" y="327.3" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">SIMD 8x8</text>
+<text x="666.2" y="354.2" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">SIMD + Tile</text>
+<text x="666.2" y="390.1" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">Sequential</text>
+</svg>

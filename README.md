@@ -109,7 +109,7 @@ results.txt         complete logged benchmark outputs (M1, M3 Pro, and M4)
 ### Test Environments
 All three machines were tested plugged in with Low Power Mode turned off.
 
-| Property | Machine 1 (Primary Baseline) | Machine 2 (Hardware Scaling Comparison) | Machine 3 (M4 Air) |
+| Property | Machine 1 (Primary Baseline) | Machine 2 (Hardware Scaling Comparison) | Machine 3 (Newer MacBook Air Comparison) |
 |---|---|---| --- |
 | **Device** | MacBook Air (M1, 2020) | MacBook Pro (M3 Pro) | MacBook Air (M4) |
 | **Memory** | 8 GB unified memory | 18 GB unified memory | 16 GB unified memory |
