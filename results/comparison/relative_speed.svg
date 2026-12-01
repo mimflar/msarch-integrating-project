@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title>How much faster the newer Macs ran the same code</title>
+<rect x="0" y="0" width="800" height="450" fill="#fcfcfb"/>
+<text x="64.0" y="30.0" font-size="16" fill="#0b0b0b" text-anchor="start" font-weight="bold">How much faster the newer Macs ran the same code</text>
+<text x="64.0" y="51.0" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">Throughput relative to the M1 Air, geometric mean over the 12 matrix sizes. Tile size 64.</text>
+<rect x="64" y="69" width="10" height="10" rx="2" fill="#3987e5"/>
+<text x="80.0" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">M3 Pro</text>
+<rect x="141.76" y="69" width="10" height="10" rx="2" fill="#0d366b"/>
+<text x="157.8" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">M4 Air</text>
+<line x1="64" y1="390.0" x2="682" y2="390.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="56.0" y="394.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">0x</text>
+<line x1="64" y1="334.4" x2="682" y2="334.4" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="338.4" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">0.5x</text>
+<line x1="64" y1="278.8" x2="682" y2="278.8" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="282.8" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">1x</text>
+<line x1="64" y1="223.2" x2="682" y2="223.2" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="227.2" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">1.5x</text>
+<line x1="64" y1="167.6" x2="682" y2="167.6" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="171.6" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">2x</text>
+<line x1="64" y1="112.0" x2="682" y2="112.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="116.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">2.5x</text>
+<text x="56.0" y="98.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">vs M1 Air</text>
+<text x="141.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">Sequential</text>
+<text x="295.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">SIMD + Tile</text>
+<text x="450.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">SIMD 8x8</text>
+<text x="604.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">Accelerate</text>
+<path d="M112.2,390.0 L112.2,176.9 Q112.2,172.9 116.2,172.9 L136.2,172.9 Q140.2,172.9 140.2,176.9 L140.2,390.0 Z" fill="#3987e5"/>
+<path d="M142.2,390.0 L142.2,168.5 Q142.2,164.5 146.2,164.5 L166.2,164.5 Q170.2,164.5 170.2,168.5 L170.2,390.0 Z" fill="#0d366b"/>
+<path d="M266.8,390.0 L266.8,244.3 Q266.8,240.3 270.8,240.3 L290.8,240.3 Q294.8,240.3 294.8,244.3 L294.8,390.0 Z" fill="#3987e5"/>
+<path d="M296.8,390.0 L296.8,241.3 Q296.8,237.3 300.8,237.3 L320.8,237.3 Q324.8,237.3 324.8,241.3 L324.8,390.0 Z" fill="#0d366b"/>
+<path d="M421.2,390.0 L421.2,256.7 Q421.2,252.7 425.2,252.7 L445.2,252.7 Q449.2,252.7 449.2,256.7 L449.2,390.0 Z" fill="#3987e5"/>
+<path d="M451.2,390.0 L451.2,254.9 Q451.2,250.9 455.2,250.9 L475.2,250.9 Q479.2,250.9 479.2,254.9 L479.2,390.0 Z" fill="#0d366b"/>
+<path d="M575.8,390.0 L575.8,268.8 Q575.8,264.8 579.8,264.8 L599.8,264.8 Q603.8,264.8 603.8,268.8 L603.8,390.0 Z" fill="#3987e5"/>
+<path d="M605.8,390.0 L605.8,222.5 Q605.8,218.5 609.8,218.5 L629.8,218.5 Q633.8,218.5 633.8,222.5 L633.8,390.0 Z" fill="#0d366b"/>
+<line x1="64" y1="278.8" x2="682" y2="278.8" stroke="#52514e" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="690.0" y="282.8" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">M1 Air = 1x</text>
+</svg>

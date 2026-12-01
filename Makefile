@@ -45,7 +45,11 @@ test: $(BUILD_DIR)/test_matmul
 charts:
 	python3 scripts/charts.py build build/charts
 
+# Cross-device comparison from the archived results/<mac>/ folders, written to results/comparison/
+compare:
+	python3 scripts/compare.py results results/comparison
+
 clean:
 	rm -rf build
 
-.PHONY: all run ablation test charts clean
+.PHONY: all run ablation test charts compare clean

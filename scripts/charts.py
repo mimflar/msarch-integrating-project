@@ -116,11 +116,11 @@ class Chart:
             self.text(LEFT - 8, y + 4, label(tick), size=11.5, fill=MUTED, anchor="end")
         self.text(LEFT - 8, self.top - 14, unit, size=11.5, fill=MUTED, anchor="end")
 
-    def x_axis(self):
+    def x_axis(self, title="Matrix size N (for N x N matrices), evenly spaced"):
         for x, size in zip(self.xs, self.sizes):
             self.text(x, self.bottom + 18, str(size), size=11.5, fill=MUTED, anchor="middle")
-        self.text(LEFT + (WIDTH - LEFT - RIGHT) / 2, HEIGHT - 16,
-                  "Matrix size N (for N x N matrices), evenly spaced", size=12, anchor="middle")
+        if title:
+            self.text(LEFT + (WIDTH - LEFT - RIGHT) / 2, HEIGHT - 16, title, size=12, anchor="middle")
 
     def save(self, path):
         body = "\n".join(self.parts)

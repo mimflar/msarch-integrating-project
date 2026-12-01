@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title>SIMD + Tile throughput on each Mac</title>
+<rect x="0" y="0" width="800" height="450" fill="#fcfcfb"/>
+<text x="64.0" y="30.0" font-size="16" fill="#0b0b0b" text-anchor="start" font-weight="bold">SIMD + Tile throughput on each Mac</text>
+<text x="64.0" y="51.0" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">GFLOPS of the 4x4 NEON kernel, higher is better. Tile size 64.</text>
+<line x1="64" y1="74" x2="82" y2="74" stroke="#86b6ef" stroke-width="2" stroke-linecap="round"/>
+<circle cx="73" cy="74" r="3.5" fill="#86b6ef"/>
+<text x="88.0" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">M1 Air</text>
+<line x1="149.76" y1="74" x2="167.76" y2="74" stroke="#3987e5" stroke-width="2" stroke-linecap="round"/>
+<circle cx="158.76" cy="74" r="3.5" fill="#3987e5"/>
+<text x="173.8" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">M3 Pro</text>
+<line x1="235.51999999999998" y1="74" x2="253.51999999999998" y2="74" stroke="#0d366b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="244.51999999999998" cy="74" r="3.5" fill="#0d366b"/>
+<text x="259.5" y="78.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">M4 Air</text>
+<line x1="64" y1="390.0" x2="682" y2="390.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="56.0" y="394.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">0</text>
+<line x1="64" y1="334.4" x2="682" y2="334.4" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="338.4" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">10</text>
+<line x1="64" y1="278.8" x2="682" y2="278.8" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="282.8" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">20</text>
+<line x1="64" y1="223.2" x2="682" y2="223.2" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="227.2" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">30</text>
+<line x1="64" y1="167.6" x2="682" y2="167.6" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="171.6" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">40</text>
+<line x1="64" y1="112.0" x2="682" y2="112.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56.0" y="116.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">50</text>
+<text x="56.0" y="98.0" font-size="11.5" fill="#898781" text-anchor="end" font-weight="normal">GFLOPS</text>
+<text x="89.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">64</text>
+<text x="141.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">67</text>
+<text x="192.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">68</text>
+<text x="244.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">128</text>
+<text x="295.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">255</text>
+<text x="347.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">256</text>
+<text x="398.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">512</text>
+<text x="450.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">1000</text>
+<text x="501.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">1024</text>
+<text x="553.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">1100</text>
+<text x="604.8" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">2048</text>
+<text x="656.2" y="408.0" font-size="11.5" fill="#898781" text-anchor="middle" font-weight="normal">4096</text>
+<text x="373.0" y="434.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">Matrix size N (for N x N matrices), evenly spaced</text>
+<path d="M89.8,209.5 L141.2,253.5 L192.8,202.1 L244.2,205.7 L295.8,215.5 L347.2,206.7 L398.8,223.0 L450.2,203.2 L501.8,243.2 L553.2,203.5 L604.8,257.0 L656.2,253.0" fill="none" stroke="#86b6ef" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89.8" cy="209.5" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="141.2" cy="253.5" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="192.8" cy="202.1" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="244.2" cy="205.7" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="295.8" cy="215.5" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="347.2" cy="206.7" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="398.8" cy="223.0" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="450.2" cy="203.2" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="501.8" cy="243.2" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="553.2" cy="203.5" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="604.8" cy="257.0" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.2" cy="253.0" r="4" fill="#86b6ef" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M89.8,131.5 L141.2,185.8 L192.8,126.8 L244.2,136.4 L295.8,148.5 L347.2,137.3 L398.8,157.0 L450.2,131.0 L501.8,206.1 L553.2,132.6 L604.8,228.7 L656.2,238.2" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89.8" cy="131.5" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="141.2" cy="185.8" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="192.8" cy="126.8" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="244.2" cy="136.4" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="295.8" cy="148.5" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="347.2" cy="137.3" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="398.8" cy="157.0" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="450.2" cy="131.0" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="501.8" cy="206.1" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="553.2" cy="132.6" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="604.8" cy="228.7" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.2" cy="238.2" r="4" fill="#3987e5" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M89.8,135.4 L141.2,188.6 L192.8,123.8 L244.2,133.2 L295.8,145.9 L347.2,133.5 L398.8,156.7 L450.2,128.4 L501.8,191.5 L553.2,127.6 L604.8,208.0 L656.2,240.4" fill="none" stroke="#0d366b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89.8" cy="135.4" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="141.2" cy="188.6" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="192.8" cy="123.8" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="244.2" cy="133.2" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="295.8" cy="145.9" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="347.2" cy="133.5" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="398.8" cy="156.7" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="450.2" cy="128.4" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="501.8" cy="191.5" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="553.2" cy="127.6" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="604.8" cy="208.0" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.2" cy="240.4" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"/>
+</svg>
